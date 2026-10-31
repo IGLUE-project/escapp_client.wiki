@@ -28,4 +28,4 @@ Escapp client can be configured by passing a settings object to the `ESCAPP` con
 | `onNewErStateCallback` | `undefined` | Callback invoked when a new escape room state is received. The updated state is passed as an argument. For details about the structure of the escape room state, see the [Escapp REST API Documentation](https://github.com/IGLUE-project/escapp/wiki/REST-API-Documentation). |
 | `onErRestartCallback` | `undefined` | Callback invoked when the escape room is restarted. |
 
-For an example of how to configure and initialize Escapp client, see the [[Installation Guide](https://chatgpt.com/c/Installation)](Installation).
+For an example of how to configure and initialize Escapp client, see the [Installation Guide](https://github.com/IGLUE-project/escapp_client/wiki/Installation).
