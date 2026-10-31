@@ -27,6 +27,7 @@ Initialize Escapp client by passing a configuration object to the `ESCAPP` const
 const ESCAPP_CLIENT_SETTINGS = {
   endpoint: "https://escapp.es/api/escapeRooms/YOUR_ROOM_ID",
   linkedPuzzleIds: [1],
+  imagesPath: "./images/",
   rtc: false
 };
 
@@ -37,6 +38,8 @@ The `endpoint` and `linkedPuzzleIds` settings depend on the escape room configur
 
 - **`endpoint`** specifies the Escapp API endpoint corresponding the escape room.
 - **`linkedPuzzleIds`** specifies the puzzles to which the web application is linked. An application can be linked to zero, one, or multiple puzzles. Puzzles are identified by their order in the escape room: `1` refers to the first puzzle, `2` to the second, and so on. For example, `[1]` links the application to the first puzzle, while `[]` indicates that the application is not linked to any puzzle.
+
+The **`endpoint`** setting specifies the path to the image assets used by Escapp client.
 
 The remaining settings control the desired behavior of Escapp client and can be customized according to the application's requirements.
 
