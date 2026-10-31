@@ -74,4 +74,4 @@ The Escapp client repository includes a sample web application that demonstrates
 
 The example covers participant validation and authentication, escape room state management, puzzle solution checking and submission, custom dialogs, notifications, and animations.
 
-You can explore its source code in the [`site` directory](https://github.com/IGLUE-project/escapp_client/tree/master/site) of the repository.
+You can explore its source code in the [`site` directory](https://github.com/IGLUE-project/escapp_client/tree/master/public/site) of the repository.
