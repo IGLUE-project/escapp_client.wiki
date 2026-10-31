@@ -5,6 +5,6 @@ By using Escapp Client, web applications can authenticate and validate participa
 
 - **Documentation for developers**
     - [Installation](https://github.com/IGLUE-project/escapp_client/wiki/Installation)
-    - [Configuration Settings]()
+    - [Configuration settings](https://github.com/IGLUE-project/escapp_client/wiki/Configuration-settings)
     - [JavaScript API]()
     - [Escapp documentation](https://github.com/IGLUE-project/escapp/wiki)
