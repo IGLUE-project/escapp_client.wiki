@@ -64,7 +64,7 @@ escapp.validate(function(success, erState) {
 
 A participant is considered validated when they have been successfully authenticated and authorized, and their participation in the escape room has been verified.
 
-Once validation is successful, your application receives the current state of the escape room through the `erState` parameter. You can then use Escapp client to check and submit puzzle solutions and access other features.
+Once validation is successful, your application receives the current state of the escape room through the `erState` parameter. You can then use Escapp client to check and submit puzzle solutions and access other features. For details about the structure of the `erState` parameter, see the [Escapp REST API Documentation](https://github.com/IGLUE-project/escapp/wiki/REST-API-Documentation).
 
 For more information about the available methods, see [JavaScript API](https://github.com/IGLUE-project/escapp_client/wiki/JavaScript-API).
 
