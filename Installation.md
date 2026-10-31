@@ -43,7 +43,7 @@ The **`imagesPath`** setting specifies the path to the image assets used by Esca
 
 The remaining settings control the desired behavior of Escapp client and can be customized according to the application's requirements.
 
-For a complete list of available configuration options, see Configuration Settings.
+For a complete list of available configuration options, see [Configuration settings](https://github.com/IGLUE-project/escapp_client/wiki/Configuration-settings).
 
 The constructor automatically initializes the library.
 
@@ -66,7 +66,7 @@ A participant is considered validated when they have been successfully authentic
 
 Once validation is successful, your application receives the current state of the escape room through the `erState` parameter. You can then use Escapp client to check and submit puzzle solutions and access other features.
 
-For more information about the available methods, see the JavaScript API page.
+For more information about the available methods, see [JavaScript API](https://github.com/IGLUE-project/escapp_client/wiki/JavaScript-API).
 
 ## Example Application
 
