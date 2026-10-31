@@ -4,8 +4,7 @@ Escapp client can be easily integrated into any client-side web application. No 
 
 ## 1. Download Escapp client
 
-Download the files from the [`dist` directory](https://github.com/IGLUE-project/escapp_client/tree/master/dist) of the Escapp Client GitHub repository.
- of the Escapp client GitHub repository.
+Download the files from the [`dist` directory](https://github.com/IGLUE-project/escapp_client/tree/master/dist) of the Escapp client GitHub repository.
 
 Copy the contents of this directory into your web application, preserving the directory structure.
 
